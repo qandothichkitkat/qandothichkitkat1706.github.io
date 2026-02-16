@@ -142,9 +142,9 @@
           changeText(button) {
             if (button === "noButton") {
               this.currentHeaderTextIndex =
-                (this.currentHeaderTextIndex + 0.15) % this.headerText.length;
+                (this.currentHeaderTextIndex + 1) % this.headerText.length;
               this.currentConfirmationIndex =
-                (this.currentConfirmationIndex + 0.15) %
+                (this.currentConfirmationIndex + 1) %
                 this.confirmationMessages.length;
               this.yesButtonSize += 0.15;
             }
